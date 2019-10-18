@@ -16,7 +16,7 @@
   callback can choose to ignore, handle, or propagate the error based on the information and context that exist at 
   that level.
 ```
-if(err) {
+```if(err) {
   // Handle "Not Found" by responding with a custom error page
   if(err.fileNotFound) {
     return this.sendErrorMessage('File Does not Exist');
@@ -26,7 +26,7 @@ if(err) {
   if(!err.noPermission) {
     return next(err);
   }
-}
+```}
 ```
 
 ** Async Functions**

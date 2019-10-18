@@ -15,7 +15,7 @@
 * When you’re consistent with this pattern, errors can be propagated up as as many times as you’d like. Each 
   callback can choose to ignore, handle, or propagate the error based on the information and context that exist at 
   that level.
-
+```
 if(err) {
   // Handle "Not Found" by responding with a custom error page
   if(err.fileNotFound) {
@@ -27,7 +27,7 @@ if(err) {
     return next(err);
   }
 }
-
+```
 
 ** Async Functions**
 

@@ -15,9 +15,9 @@ app.use('/user/:id', function (req, res, next) {
 app.get('/user/:id', function (req, res, next) {
   res.send('USER')
 })
-
+```
 **Router-level middleware**
-
+```
 var app = express()
 var router = express.Router()
 

@@ -15,8 +15,8 @@
   work well. Under reasonable assumptions, the average time required to search for an element in a hash table is 
   O(1).
       * Ex: 
-       ``` 
-       void countFre(string S)
+```
+void countFre(string S)
     {
         for(char c = ‘a’;c <= ‘z’;++c)
         {
@@ -27,4 +27,4 @@
             cout << c << ‘ ‘ << frequency << endl;
         }
     }
-       ```
+```
